@@ -1,0 +1,357 @@
+<mxfile host="drawio-plugin" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" modified="2026-12-05T14:55:57.007Z" version="22.1.22" etag="f-Sr93CkkmXmHhPy940j" type="embed">
+  <diagram id="cronicas-ebano-uml" name="Diagrama de Clases UML">
+    <mxGraphModel dx="843" dy="624" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1660" pageHeight="1140" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="pkg-entidades" value="entidades" style="shape=folder;fontStyle=1;tabWidth=130;tabHeight=24;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;container=0;whiteSpace=wrap;fillColor=#f8fafc;strokeColor=#94a3b8;dashed=1;dashPattern=6 4;fontFamily=Courier New;fontSize=13;fontColor=#0f172a;align=left;spacingLeft=10;" parent="1" vertex="1">
+          <mxGeometry x="25" y="64" width="1060" height="618" as="geometry" />
+        </mxCell>
+        <mxCell id="pkg-inventario" value="inventario" style="shape=folder;fontStyle=1;tabWidth=130;tabHeight=24;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;container=0;whiteSpace=wrap;fillColor=#f8fafc;strokeColor=#94a3b8;dashed=1;dashPattern=6 4;fontFamily=Courier New;fontSize=13;fontColor=#0f172a;align=left;spacingLeft=10;" parent="1" vertex="1">
+          <mxGeometry x="25" y="726" width="1060" height="358" as="geometry" />
+        </mxCell>
+        <mxCell id="pkg-combate" value="combate" style="shape=folder;fontStyle=1;tabWidth=130;tabHeight=24;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;container=0;whiteSpace=wrap;fillColor=#f8fafc;strokeColor=#94a3b8;dashed=1;dashPattern=6 4;fontFamily=Courier New;fontSize=13;fontColor=#0f172a;align=left;spacingLeft=10;" parent="1" vertex="1">
+          <mxGeometry x="1150" y="64" width="485" height="1020" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-combatiente" value="&lt;span style=&quot;font-weight:normal;font-size:11px;color:#475569;&quot;&gt;«abstract»&lt;/span&gt;&lt;br&gt;&lt;i&gt;&lt;b&gt;Combatiente&lt;/b&gt;&lt;/i&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#e0f2fe;strokeColor=#1e293b;fontColor=#0f172a;fontSize=13;" parent="1" vertex="1">
+          <mxGeometry x="355" y="100" width="320" height="206" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-combatiente-attr" value="# nombre : String&lt;br&gt;# vidaActual : int&lt;br&gt;# vidaMaxima : int&lt;br&gt;# nivel : int" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Courier New;fontSize=11;fontColor=#0f172a;" parent="cls-combatiente" vertex="1">
+          <mxGeometry y="40" width="320" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-combatiente-div" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#94a3b8;" parent="cls-combatiente" vertex="1">
+          <mxGeometry y="112" width="320" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-combatiente-meth" value="+ recibirDano(dano: int) : void&lt;br&gt;+ estaVivo() : boolean&lt;br&gt;+ atacar(obj: Combatiente) : int&lt;br&gt;+ atacar(obj: Combatiente, bonus: int) : int&lt;br&gt;&lt;i style=&quot;color:#1d4ed8;&quot;&gt;&lt;b&gt;+ calcularAtaque() : int&lt;/b&gt;&lt;/i&gt;" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Courier New;fontSize=11;fontColor=#0f172a;" parent="cls-combatiente" vertex="1">
+          <mxGeometry y="120" width="320" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-enemigo" value="&lt;span style=&quot;font-weight:normal;font-size:11px;color:#475569;&quot;&gt;«abstract»&lt;/span&gt;&lt;br&gt;&lt;i&gt;&lt;b&gt;Enemigo&lt;/b&gt;&lt;/i&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#e0f2fe;strokeColor=#1e293b;fontColor=#0f172a;fontSize=13;" parent="1" vertex="1">
+          <mxGeometry x="100" y="350" width="225" height="122" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-enemigo-attr" value="# danoBase : int" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Courier New;fontSize=11;fontColor=#0f172a;" parent="cls-enemigo" vertex="1">
+          <mxGeometry y="40" width="225" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-enemigo-div" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#94a3b8;" parent="cls-enemigo" vertex="1">
+          <mxGeometry y="68" width="225" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-enemigo-meth" value="&lt;i style=&quot;color:#1d4ed8;&quot;&gt;&lt;b&gt;+ calcularAtaque() : int&lt;/b&gt;&lt;/i&gt;&lt;br&gt;+ getDanoBase() : int" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Courier New;fontSize=11;fontColor=#0f172a;" parent="cls-enemigo" vertex="1">
+          <mxGeometry y="76" width="225" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-orco" value="&lt;b&gt;Orco&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#e0f2fe;strokeColor=#1e293b;fontColor=#0f172a;fontSize=13;" parent="1" vertex="1">
+          <mxGeometry x="45" y="535" width="165" height="114" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-orco-attr" value="- furia : int" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Courier New;fontSize=11;fontColor=#0f172a;" parent="cls-orco" vertex="1">
+          <mxGeometry y="30" width="165" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-orco-div" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#94a3b8;" parent="cls-orco" vertex="1">
+          <mxGeometry y="58" width="165" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-orco-meth" value="+ calcularAtaque():int&lt;br&gt;+ getFuria() : int" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Courier New;fontSize=11;fontColor=#0f172a;" parent="cls-orco" vertex="1">
+          <mxGeometry y="66" width="165" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-dragon" value="&lt;b&gt;Dragon&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#e0f2fe;strokeColor=#1e293b;fontColor=#0f172a;fontSize=13;" parent="1" vertex="1">
+          <mxGeometry x="225" y="535" width="165" height="114" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-dragon-attr" value="- poderFuego : int" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Courier New;fontSize=11;fontColor=#0f172a;" parent="cls-dragon" vertex="1">
+          <mxGeometry y="30" width="165" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-dragon-div" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#94a3b8;" parent="cls-dragon" vertex="1">
+          <mxGeometry y="58" width="165" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-dragon-meth" value="+ calcularAtaque():int&lt;br&gt;+ getPoderFuego():int" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Courier New;fontSize=11;fontColor=#0f172a;" parent="cls-dragon" vertex="1">
+          <mxGeometry y="66" width="165" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-jugador" value="&lt;b&gt;Jugador&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#e0f2fe;strokeColor=#1e293b;fontColor=#0f172a;fontSize=13;" parent="1" vertex="1">
+          <mxGeometry x="420" y="355" width="190" height="114" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-jugador-attr" value="- nombreUsuario : String" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Courier New;fontSize=11;fontColor=#0f172a;" parent="cls-jugador" vertex="1">
+          <mxGeometry y="30" width="190" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-jugador-div" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#94a3b8;" parent="cls-jugador" vertex="1">
+          <mxGeometry y="58" width="190" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-jugador-meth" value="+ controlar(p:Personaje)&lt;br&gt;+ getPersonaje():Personaje" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Courier New;fontSize=11;fontColor=#0f172a;" parent="cls-jugador" vertex="1">
+          <mxGeometry y="66" width="190" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-personaje" value="&lt;span style=&quot;font-weight:normal;font-size:11px;color:#475569;&quot;&gt;«abstract»&lt;/span&gt;&lt;br&gt;&lt;i&gt;&lt;b&gt;Personaje&lt;/b&gt;&lt;/i&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#e0f2fe;strokeColor=#1e293b;fontColor=#0f172a;fontSize=13;" parent="1" vertex="1">
+          <mxGeometry x="680" y="340" width="250" height="148" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-personaje-attr" value="- inventario : Inventario&lt;br&gt;- equipo : Equipo" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Courier New;fontSize=11;fontColor=#0f172a;" parent="cls-personaje" vertex="1">
+          <mxGeometry y="40" width="250" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-personaje-div" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#94a3b8;" parent="cls-personaje" vertex="1">
+          <mxGeometry y="82" width="250" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-personaje-meth" value="+ usarObjeto(obj: Objeto) : void&lt;br&gt;+ curar(cantidad: int) : void&lt;br&gt;+ soltarObjetos() : List&amp;lt;Objeto&amp;gt;" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Courier New;fontSize=11;fontColor=#0f172a;" parent="cls-personaje" vertex="1">
+          <mxGeometry y="90" width="250" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-guerrero" value="&lt;b&gt;Guerrero&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#e0f2fe;strokeColor=#1e293b;fontColor=#0f172a;fontSize=13;" parent="1" vertex="1">
+          <mxGeometry x="440" y="535" width="175" height="114" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-guerrero-attr" value="- fuerza : int" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Courier New;fontSize=11;fontColor=#0f172a;" parent="cls-guerrero" vertex="1">
+          <mxGeometry y="30" width="175" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-guerrero-div" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#94a3b8;" parent="cls-guerrero" vertex="1">
+          <mxGeometry y="58" width="175" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-guerrero-meth" value="+ calcularAtaque() : int&lt;br&gt;+ getFuerza() : int" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Courier New;fontSize=11;fontColor=#0f172a;" parent="cls-guerrero" vertex="1">
+          <mxGeometry y="66" width="175" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-mago" value="&lt;b&gt;Mago&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#e0f2fe;strokeColor=#1e293b;fontColor=#0f172a;fontSize=13;" parent="1" vertex="1">
+          <mxGeometry x="635" y="535" width="210" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-mago-attr" value="- mana : int&lt;br&gt;- poderMagico : int" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Courier New;fontSize=11;fontColor=#0f172a;" parent="cls-mago" vertex="1">
+          <mxGeometry y="30" width="210" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-mago-div" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#94a3b8;" parent="cls-mago" vertex="1">
+          <mxGeometry y="72" width="210" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-mago-meth" value="+ calcularAtaque() : int&lt;br&gt;+ recargarMana(c: int) : void" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Courier New;fontSize=11;fontColor=#0f172a;" parent="cls-mago" vertex="1">
+          <mxGeometry y="80" width="210" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-arquero" value="&lt;b&gt;Arquero&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#e0f2fe;strokeColor=#1e293b;fontColor=#0f172a;fontSize=13;" parent="1" vertex="1">
+          <mxGeometry x="865" y="535" width="200" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-arquero-attr" value="- punteria : int&lt;br&gt;- flechas : int" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Courier New;fontSize=11;fontColor=#0f172a;" parent="cls-arquero" vertex="1">
+          <mxGeometry y="30" width="200" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-arquero-div" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#94a3b8;" parent="cls-arquero" vertex="1">
+          <mxGeometry y="72" width="200" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-arquero-meth" value="+ calcularAtaque() : int&lt;br&gt;+ recargarFlechas(c: int)" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Courier New;fontSize=11;fontColor=#0f172a;" parent="cls-arquero" vertex="1">
+          <mxGeometry y="80" width="200" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-arma" value="&lt;b&gt;Arma&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#e0f2fe;strokeColor=#1e293b;fontColor=#0f172a;fontSize=13;" parent="1" vertex="1">
+          <mxGeometry x="50" y="780" width="225" height="114" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-arma-attr" value="- danoBase : int" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Courier New;fontSize=11;fontColor=#0f172a;" parent="cls-arma" vertex="1">
+          <mxGeometry y="30" width="225" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-arma-div" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#94a3b8;" parent="cls-arma" vertex="1">
+          <mxGeometry y="58" width="225" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-arma-meth" value="+ usar(p: Personaje) : void&lt;br&gt;+ getDanoBase() : int" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Courier New;fontSize=11;fontColor=#0f172a;" parent="cls-arma" vertex="1">
+          <mxGeometry y="66" width="225" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-pocion" value="&lt;b&gt;Pocion&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#e0f2fe;strokeColor=#1e293b;fontColor=#0f172a;fontSize=13;" parent="1" vertex="1">
+          <mxGeometry x="50" y="925" width="225" height="114" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-pocion-attr" value="- vidaRestaurada : int" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Courier New;fontSize=11;fontColor=#0f172a;" parent="cls-pocion" vertex="1">
+          <mxGeometry y="30" width="225" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-pocion-div" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#94a3b8;" parent="cls-pocion" vertex="1">
+          <mxGeometry y="58" width="225" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-pocion-meth" value="+ usar(p: Personaje) : void&lt;br&gt;+ getVidaRestaurada() : int" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Courier New;fontSize=11;fontColor=#0f172a;" parent="cls-pocion" vertex="1">
+          <mxGeometry y="66" width="225" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-objeto" value="&lt;span style=&quot;font-weight:normal;font-size:11px;color:#475569;&quot;&gt;«abstract»&lt;/span&gt;&lt;br&gt;&lt;i&gt;&lt;b&gt;Objeto&lt;/b&gt;&lt;/i&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#e0f2fe;strokeColor=#1e293b;fontColor=#0f172a;fontSize=13;" parent="1" vertex="1">
+          <mxGeometry x="385" y="790" width="235" height="148" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-objeto-attr" value="# nombre : String&lt;br&gt;# peso : double" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Courier New;fontSize=11;fontColor=#0f172a;" parent="cls-objeto" vertex="1">
+          <mxGeometry y="40" width="235" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-objeto-div" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#94a3b8;" parent="cls-objeto" vertex="1">
+          <mxGeometry y="82" width="235" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-objeto-meth" value="&lt;i style=&quot;color:#1d4ed8;&quot;&gt;&lt;b&gt;+ usar(p: Personaje) : void&lt;/b&gt;&lt;/i&gt;&lt;br&gt;+ getNombre() : String&lt;br&gt;+ getPeso() : double" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Courier New;fontSize=11;fontColor=#0f172a;" parent="cls-objeto" vertex="1">
+          <mxGeometry y="90" width="235" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-inventario" value="&lt;b&gt;Inventario&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#e0f2fe;strokeColor=#1e293b;fontColor=#0f172a;fontSize=13;" parent="1" vertex="1">
+          <mxGeometry x="755" y="790" width="300" height="172" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-inventario-attr" value="- capacidadMaxima : double&lt;br&gt;- objetos : List&amp;lt;Objeto&amp;gt;" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Courier New;fontSize=11;fontColor=#0f172a;" parent="cls-inventario" vertex="1">
+          <mxGeometry y="30" width="300" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-inventario-div" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#94a3b8;" parent="cls-inventario" vertex="1">
+          <mxGeometry y="72" width="300" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-inventario-meth" value="+ agregar(obj: Objeto) : void&lt;br&gt;+ agregar(objs: List&amp;lt;Objeto&amp;gt;) : void&lt;br&gt;+ quitar(obj: Objeto) : boolean&lt;br&gt;+ getPesoActual() : double&lt;br&gt;+ listarContenido() : List&amp;lt;Objeto&amp;gt;" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Courier New;fontSize=11;fontColor=#0f172a;" parent="cls-inventario" vertex="1">
+          <mxGeometry y="80" width="300" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-equipo" value="&lt;b&gt;Equipo&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#e0f2fe;strokeColor=#1e293b;fontColor=#0f172a;fontSize=13;" parent="1" vertex="1">
+          <mxGeometry x="1195" y="320" width="390" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-equipo-attr" value="- nombre : String&lt;br&gt;- capacidadMaxima : int&lt;br&gt;- miembros : List&amp;lt;Personaje&amp;gt;" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Courier New;fontSize=11;fontColor=#0f172a;" parent="cls-equipo" vertex="1">
+          <mxGeometry y="30" width="390" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-equipo-div" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#94a3b8;" parent="cls-equipo" vertex="1">
+          <mxGeometry y="86" width="390" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-equipo-meth" value="+ agregarMiembro(p: Personaje) : void&lt;br&gt;+ removerMiembro(p: Personaje) : void&lt;br&gt;+ disolver() : void&lt;br&gt;+ getMiembros() : List&amp;lt;Personaje&amp;gt;" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Courier New;fontSize=11;fontColor=#0f172a;" parent="cls-equipo" vertex="1">
+          <mxGeometry y="94" width="390" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-mazmorra" value="&lt;b&gt;Mazmorra&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#e0f2fe;strokeColor=#1e293b;fontColor=#0f172a;fontSize=13;" parent="1" vertex="1">
+          <mxGeometry x="1195" y="600" width="390" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-mazmorra-attr" value="- nombre : String&lt;br&gt;- historial : List&amp;lt;RegistroCombate&amp;gt;" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Courier New;fontSize=11;fontColor=#0f172a;" parent="cls-mazmorra" vertex="1">
+          <mxGeometry y="30" width="390" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-mazmorra-div" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#94a3b8;" parent="cls-mazmorra" vertex="1">
+          <mxGeometry y="72" width="390" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-mazmorra-meth" value="+ iniciarCombate() : void&lt;br&gt;+ ejecutarRonda() : void&lt;br&gt;+ getHistorial() : List&amp;lt;RegistroCombate&amp;gt;" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Courier New;fontSize=11;fontColor=#0f172a;" parent="cls-mazmorra" vertex="1">
+          <mxGeometry y="80" width="390" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-registro" value="&lt;span style=&quot;font-weight:normal;font-size:11px;color:#475569;&quot;&gt;«inmutable»&lt;/span&gt;&lt;br&gt;&lt;b&gt;RegistroCombate&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#e0f2fe;strokeColor=#1e293b;fontColor=#0f172a;fontSize=13;" parent="1" vertex="1">
+          <mxGeometry x="1195" y="870" width="390" height="162" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-registro-attr" value="- atacante : String&lt;br&gt;- objetivo : String&lt;br&gt;- danoCausado : int" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Courier New;fontSize=11;fontColor=#0f172a;" parent="cls-registro" vertex="1">
+          <mxGeometry y="40" width="390" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-registro-div" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#94a3b8;" parent="cls-registro" vertex="1">
+          <mxGeometry y="96" width="390" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-registro-meth" value="+ getAtacante() : String&lt;br&gt;+ getObjetivo() : String&lt;br&gt;+ getDanoCausado() : int" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Courier New;fontSize=11;fontColor=#0f172a;" parent="cls-registro" vertex="1">
+          <mxGeometry y="104" width="390" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="note-sobrecarga" value="&lt;b&gt;«nota» Método sobrecargado:&lt;/b&gt;&lt;br&gt;• atacar(objetivo: Combatiente)&lt;br&gt;• atacar(objetivo: Combatiente, bonus: int)&lt;br&gt;&lt;span style=&quot;color:#64748b;&quot;&gt;(También agregar() en Inventario)&lt;/span&gt;" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=18;fillColor=#fef9c3;strokeColor=#ca8a04;fontColor=#1e293b;align=left;verticalAlign=top;spacing=8;fontFamily=Courier New;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="720" y="124" width="340" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-note" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#ca8a04;strokeWidth=1.5;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.35;entryDx=0;entryDy=0;" parent="1" source="note-sobrecarga" target="cls-combatiente" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="her-enemigo-combatiente" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=0;endSize=12;strokeColor=#0f172a;strokeWidth=1.8;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="cls-enemigo" target="cls-combatiente" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="her-personaje-combatiente" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=0;endSize=12;strokeColor=#0f172a;strokeWidth=1.8;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="cls-personaje" target="cls-combatiente" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="her-orco-enemigo" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=0;endSize=12;strokeColor=#0f172a;strokeWidth=1.8;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="cls-orco" target="cls-enemigo" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="her-dragon-enemigo" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=0;endSize=12;strokeColor=#0f172a;strokeWidth=1.8;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="cls-dragon" target="cls-enemigo" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="her-guerrero-personaje" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=0;endSize=12;strokeColor=#0f172a;strokeWidth=1.8;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.35;entryY=1;entryDx=0;entryDy=0;" parent="1" source="cls-guerrero" target="cls-personaje" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="her-mago-personaje" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=0;endSize=12;strokeColor=#0f172a;strokeWidth=1.8;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.35;entryY=1;entryDx=0;entryDy=0;" parent="1" source="cls-mago" target="cls-personaje" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="her-arquero-personaje" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=0;endSize=12;strokeColor=#0f172a;strokeWidth=1.8;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.35;entryY=1;entryDx=0;entryDy=0;" parent="1" source="cls-arquero" target="cls-personaje" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="her-arma-objeto" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=0;endSize=12;strokeColor=#0f172a;strokeWidth=1.8;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="cls-arma" target="cls-objeto" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="her-pocion-objeto" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=0;endSize=12;strokeColor=#0f172a;strokeWidth=1.8;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="cls-pocion" target="cls-objeto" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="asoc-jugador-personaje" value="controla" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;endSize=10;strokeColor=#0f172a;strokeWidth=1.8;fontSize=11;fontStyle=1;fontColor=#334155;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.49;entryDx=0;entryDy=0;" parent="1" source="cls-jugador" target="cls-personaje" edge="1">
+          <mxGeometry y="12" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mult-jp-1" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Courier New;fontSize=11;fontStyle=1;fontColor=#0f172a;" parent="asoc-jugador-personaje" vertex="1" connectable="0">
+          <mxGeometry x="-0.75" y="-12" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mult-jp-2" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Courier New;fontSize=11;fontStyle=1;fontColor=#0f172a;" parent="asoc-jugador-personaje" vertex="1" connectable="0">
+          <mxGeometry x="0.72" y="-12" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="asoc-mazmorra-equipo" value="enfrenta" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;endSize=10;strokeColor=#0f172a;strokeWidth=1.8;fontSize=11;fontStyle=1;fontColor=#334155;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="cls-mazmorra" target="cls-equipo" edge="1">
+          <mxGeometry y="28" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mult-me-1" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Courier New;fontSize=11;fontStyle=1;fontColor=#0f172a;" parent="asoc-mazmorra-equipo" vertex="1" connectable="0">
+          <mxGeometry x="-0.75" y="-14" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mult-me-2" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Courier New;fontSize=11;fontStyle=1;fontColor=#0f172a;" parent="asoc-mazmorra-equipo" vertex="1" connectable="0">
+          <mxGeometry x="0.75" y="-14" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="asoc-mazmorra-enemigo" value="contiene" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;endSize=10;strokeColor=#0f172a;strokeWidth=1.8;fontSize=11;fontStyle=1;fontColor=#334155;exitX=0;exitY=0.73;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="cls-mazmorra" target="cls-enemigo" edge="1">
+          <mxGeometry x="-0.15" y="-12" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="405" y="710" />
+              <mxPoint x="405" y="411" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mult-men-1" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Courier New;fontSize=11;fontStyle=1;fontColor=#0f172a;" parent="asoc-mazmorra-enemigo" vertex="1" connectable="0">
+          <mxGeometry x="-0.94" y="-12" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mult-men-2" value="1..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Courier New;fontSize=11;fontStyle=1;fontColor=#0f172a;" parent="asoc-mazmorra-enemigo" vertex="1" connectable="0">
+          <mxGeometry x="0.93" y="-14" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="agreg-equipo-personaje" value="agrupa" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=diamondThin;startFill=0;startSize=14;endArrow=none;endFill=0;strokeColor=#0f172a;strokeWidth=1.8;fontSize=11;fontStyle=1;fontColor=#334155;exitX=0;exitY=0.47;exitDx=0;exitDy=0;entryX=1;entryY=0.41;entryDx=0;entryDy=0;" parent="1" source="cls-equipo" target="cls-personaje" edge="1">
+          <mxGeometry y="-12" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mult-ep-1" value="0..1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Courier New;fontSize=11;fontStyle=1;fontColor=#0f172a;" parent="agreg-equipo-personaje" vertex="1" connectable="0">
+          <mxGeometry x="-0.75" y="14" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mult-ep-2" value="0..3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Courier New;fontSize=11;fontStyle=1;fontColor=#0f172a;" parent="agreg-equipo-personaje" vertex="1" connectable="0">
+          <mxGeometry x="0.82" y="14" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="agreg-inventario-objeto" value="almacena" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=diamondThin;startFill=0;startSize=14;endArrow=none;endFill=0;strokeColor=#0f172a;strokeWidth=1.8;fontSize=11;fontStyle=1;fontColor=#334155;exitX=0;exitY=0.43;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="cls-inventario" target="cls-objeto" edge="1">
+          <mxGeometry y="-12" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mult-io-1" value="0..1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Courier New;fontSize=11;fontStyle=1;fontColor=#0f172a;" parent="agreg-inventario-objeto" vertex="1" connectable="0">
+          <mxGeometry x="-0.65" y="14" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mult-io-2" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Courier New;fontSize=11;fontStyle=1;fontColor=#0f172a;" parent="agreg-inventario-objeto" vertex="1" connectable="0">
+          <mxGeometry x="0.72" y="14" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="comp-personaje-inventario" value="posee" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;endFill=0;strokeColor=#0f172a;strokeWidth=1.8;fontSize=11;fontStyle=1;fontColor=#334155;exitX=1;exitY=0.81;exitDx=0;exitDy=0;entryX=1;entryY=0.52;entryDx=0;entryDy=0;" parent="1" source="cls-personaje" target="cls-inventario" edge="1">
+          <mxGeometry x="-0.78" y="12" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1115" y="460" />
+              <mxPoint x="1115" y="880" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mult-pi-1" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Courier New;fontSize=11;fontStyle=1;fontColor=#0f172a;" parent="comp-personaje-inventario" vertex="1" connectable="0">
+          <mxGeometry x="-0.92" y="-14" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mult-pi-2" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Courier New;fontSize=11;fontStyle=1;fontColor=#0f172a;" parent="comp-personaje-inventario" vertex="1" connectable="0">
+          <mxGeometry x="0.93" y="12" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="comp-mazmorra-registro" value="registra" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;endFill=0;strokeColor=#0f172a;strokeWidth=1.8;fontSize=11;fontStyle=1;fontColor=#334155;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="cls-mazmorra" target="cls-registro" edge="1">
+          <mxGeometry y="28" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mult-mr-1" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Courier New;fontSize=11;fontStyle=1;fontColor=#0f172a;" parent="comp-mazmorra-registro" vertex="1" connectable="0">
+          <mxGeometry x="-0.68" y="-14" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mult-mr-2" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Courier New;fontSize=11;fontStyle=1;fontColor=#0f172a;" parent="comp-mazmorra-registro" vertex="1" connectable="0">
+          <mxGeometry x="0.72" y="-18" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
