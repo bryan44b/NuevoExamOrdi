@@ -6,13 +6,15 @@ public class Dragon extends Enemigo {
 
     public Dragon(String nombre, int vidaMaxima, int nivel, int danoBase, int poderFuego) {
         super(nombre, vidaMaxima, nivel, danoBase);
-        // TODO: Inicializar poderFuego
+        if (poderFuego < 0) {
+            throw new IllegalArgumentException("El poder de fuego no puede ser negativo.");
+        }
+        this.poderFuego = poderFuego;
     }
 
     @Override
     public int calcularAtaque() {
-        // TODO: Calcular ataque propio del Dragón (debe causar más daño que el Orco)
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        return danoBase + 2 * poderFuego + 2 * nivel;
     }
 
     public int getPoderFuego() {

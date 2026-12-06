@@ -1,31 +1,65 @@
 package entidades;
 
 import combate.Equipo;
+import inventario.Arma;
 import inventario.Inventario;
 import inventario.Objeto;
+import java.util.Collections;
 import java.util.List;
 
 public abstract class Personaje extends Combatiente {
 
     private Inventario inventario;
     private Equipo equipo;
+    private Arma armaEquipada;
 
     public Personaje(String nombre, int vidaMaxima, int nivel, double capacidadInventario) {
         super(nombre, vidaMaxima, nivel);
-        // TODO: Composición — crear el Inventario dentro de Personaje
+        // Composición: el personaje crea y controla el ciclo de vida de su propio inventario
+        this.inventario = new Inventario(capacidadInventario);
     }
 
     public void usarObjeto(Objeto obj) {
-        // TODO: Usar el objeto sobre este personaje
+        if (!estaVivo()) {
+            throw new IllegalStateException("Un personaje eliminado no puede usar objetos.");
+        }
+        if (obj == null) {
+            throw new IllegalArgumentException("El objeto a usar no puede ser nulo.");
+        }
+        obj.usar(this);
+    }
+
+    public void equiparArma(Arma arma) {
+        this.armaEquipada = arma;
+    }
+
+    public Arma getArmaEquipada() {
+        return armaEquipada;
+    }
+
+    public int getBonusArma() {
+        return armaEquipada != null ? armaEquipada.getDanoBase() : 0;
     }
 
     public void curar(int cantidad) {
-        // TODO: Restaurar vida sin superar vidaMaxima
+        if (!estaVivo() || cantidad <= 0) {
+            return;
+        }
+        vidaActual = Math.min(vidaMaxima, vidaActual + cantidad);
     }
 
+    /**
+     * Al morir definitivamente un personaje, su inventario deja de existir (composición)
+     * y los objetos que contenía se devuelven para caer al suelo del mapa (agregación).
+     */
     public List<Objeto> soltarObjetos() {
-        // TODO: Extraer los objetos del inventario, eliminar referencia al inventario (null) y devolverlos para que caigan al suelo
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        if (inventario == null) {
+            return Collections.emptyList();
+        }
+        List<Objeto> objetosCaidos = inventario.vaciarYExtraer();
+        inventario = null;
+        armaEquipada = null;
+        return objetosCaidos;
     }
 
     public Inventario getInventario() {

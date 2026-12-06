@@ -6,11 +6,17 @@ public class Jugador {
     private Personaje personaje;
 
     public Jugador(String nombreUsuario) {
-        // TODO: Inicializar nombreUsuario
+        if (nombreUsuario == null || nombreUsuario.isBlank()) {
+            throw new IllegalArgumentException("El nombre de usuario no puede estar vacío.");
+        }
+        this.nombreUsuario = nombreUsuario;
     }
 
     public void controlar(Personaje p) {
-        // TODO: Asignar el personaje controlado por el jugador
+        if (p == null) {
+            throw new IllegalArgumentException("El personaje a controlar no puede ser nulo.");
+        }
+        this.personaje = p;
     }
 
     public Personaje getPersonaje() {

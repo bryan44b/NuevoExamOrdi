@@ -6,7 +6,10 @@ public abstract class Enemigo extends Combatiente {
 
     public Enemigo(String nombre, int vidaMaxima, int nivel, int danoBase) {
         super(nombre, vidaMaxima, nivel);
-        // TODO: Inicializar danoBase
+        if (danoBase < 0) {
+            throw new IllegalArgumentException("El daño base del enemigo no puede ser negativo.");
+        }
+        this.danoBase = danoBase;
     }
 
     @Override

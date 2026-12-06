@@ -7,17 +7,29 @@ public class Arquero extends Personaje {
 
     public Arquero(String nombre, int vidaMaxima, int nivel, double capacidadInventario, int punteria, int flechas) {
         super(nombre, vidaMaxima, nivel, capacidadInventario);
-        // TODO: Inicializar punteria y flechas
+        if (punteria < 0) {
+            throw new IllegalArgumentException("La puntería no puede ser negativa.");
+        }
+        if (flechas < 0) {
+            throw new IllegalArgumentException("La cantidad de flechas no puede ser negativa.");
+        }
+        this.punteria = punteria;
+        this.flechas = flechas;
     }
 
     @Override
     public int calcularAtaque() {
-        // TODO: punteria + nivel (gasta 1 flecha; sin flechas retorna 0)
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        if (flechas <= 0) {
+            return 0;
+        }
+        flechas--;
+        return punteria + nivel;
     }
 
     public void recargarFlechas(int cantidad) {
-        // TODO: Incrementar flechas
+        if (cantidad > 0) {
+            flechas += cantidad;
+        }
     }
 
     public int getPunteria() {
