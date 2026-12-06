@@ -80,6 +80,9 @@ public class Mazmorra {
                         + caidos.size() + " objeto(s): " + caidos);
             }
         }
+        if (estaTerminada()) {
+            equipo.disolver();
+        }
     }
 
     private void registrarAtaque(Combatiente atacante, Combatiente objetivo, int dano) {
